@@ -3,8 +3,8 @@ services:
     image: vinicenter/ragtech-ups-monitor:latest
     container_name: ragtech-ups-monitor
     restart: unless-stopped
-    devices:
-      - /dev/ttyACM0:/dev/ttyACM0
+    volumes:
+      - /dev:/dev
     environment:
       - UPS_REQUEST_HEX=$UPS_REQUEST_HEX
       - UPTIME_KUMA_URL=$UPTIME_KUMA_UPS_URL
