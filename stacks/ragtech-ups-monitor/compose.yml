@@ -1,6 +1,6 @@
 services:
   ragtech-ups-monitor:
-    image: vinicenter/ragtech-ups-monitor:latest
+    image: vinicenter/ragtech-ups-monitor:1.1.0
     container_name: ragtech-ups-monitor
     restart: unless-stopped
     volumes:
